@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MediaToolkit.WebRtc.Native.win-x64" Version="0.24.6.1" GeneratePathProperty="true" PrivateAssets="all" ExcludeAssets="build" />
+    <None Include="$(PkgMediaToolkit_WebRtc_Native_win-x64)\native\win-x64\datachannel.dll" Link="datachannel.dll" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(NativeOutput)\RemoteCore.dll" Link="RemoteCore.dll" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
